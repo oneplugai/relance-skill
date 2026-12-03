@@ -1,0 +1,16 @@
+{
+  "name": "oneplugai",
+  "owner": {
+    "name": "OnePlugAI"
+  },
+  "metadata": {
+    "description": "Les systèmes Claude gratuits d'OnePlugAI."
+  },
+  "plugins": [
+    {
+      "name": "relance",
+      "source": ".",
+      "description": "Relit vos mails envoyés, trouve qui relancer, calcule l'argent qui dort et prépare les brouillons de relance. N'envoie jamais rien."
+    }
+  ]
+}
