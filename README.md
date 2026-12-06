@@ -87,7 +87,7 @@ ou
 - **Jamais de menace, de pénalité ni de mise en demeure** que vous n'avez pas demandées. Pour le juridique : votre expert-comptable.
 - Des messages courts (3 à 5 phrases), une seule demande claire, pas de « je me permets de vous relancer ».
 
-## ⚠️ Pour être honnête
+## ⚠️ Information Importante
 
 - Il ne voit que ce qui est **écrit dans vos mails**. Une facture envoyée par un logiciel de facturation sans passer par votre boîte, il ne la voit pas.
 - **Relisez toujours les brouillons** : Claude ne connaît pas toute l'histoire avec votre client.
